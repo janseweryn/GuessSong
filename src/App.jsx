@@ -1063,6 +1063,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+  "2026-11-29": [
+     {
+      title: "Die Young",
+      artist: "Kesha",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/e4/44/52e44453-abd4-6a0d-195e-7e339dea4525/886443748880.jpg/600x600bb.jpg",
+      snippet: "/songs/pop/kesha_die_young.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Way Down We Go",
+      artist: "KALEO",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/74/fb/5e/74fb5e22-3a1b-4468-dc14-e097dc635e44/075679911506.jpg/600x600bb.jpg",
+      snippet: "/songs/rock/kaleo_way_down_we_go.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "Bania U Cygana",
+      artist: "ZeRO",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/cb/9e/23/cb9e234d-9dbf-93af-9508-38a8c9dfa05b/192914281627.jpg/600x600bb.jpg",
+      snippet: "/songs/Polskie/zero_bania_u_cygana.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
