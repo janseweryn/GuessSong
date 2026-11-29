@@ -1088,6 +1088,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+   "2026-11-30": [
+     {
+      title: "Summertime Sadness",
+      artist: "Lana Del Rey",
+      cover: "/songs/covers/borndie.jpg",
+      snippet:"/songs/pop/zamiataj_sedes.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Blowin' In the Wind",
+      artist: "Bob Dylan",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/63/3c/98/633c98ab-b4f3-3f40-798b-bdb49d923468/074640878626.jpg/600x600bb.jpg",
+      snippet: "/songs/pop/bob_dylan_blowin_in_the_wind.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "Say So",
+      artist: "Doja Cat",  
+      cover: "/songs/covers/pink.jpg",
+      snippet:  "/songs/pop/sayso.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
