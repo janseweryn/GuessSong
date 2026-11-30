@@ -1113,6 +1113,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+   "2026-12-01": [
+     {
+      title: "take me home (4 christmas)",
+      artist: "Olivia Rodrigo",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/a6/39/4fa63976-a53a-0084-ef73-b49bc2d8c29e/26UM1IM40331.rgb.jpg/600x600bb.jpg",
+      snippet:"/songs/pop/olivia_rodrigo_take_me_home_4_christmas.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "It's Beginning To Look a Lot Like Christmas",
+      artist: "Michael Bublé",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/600x600bb.jpg",
+      snippet: "/songs/pop/michael_bubl_it_s_beginning_to_look_a_lot_like_christmas.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "Coldest Winter",
+      artist: "Doja Cat",  
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4d/75/2d/4d752db1-022d-f65d-40a1-a2390f01427a/13UAEIM26465.rgb.jpg/600x600bb.jpg",
+      snippet:  "/songs/rap/kanye_west_coldest_winter.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
