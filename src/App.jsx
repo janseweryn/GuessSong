@@ -1113,7 +1113,7 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
-   "2026-12-01": [
+   "2026-12-02": [
      {
       title: "take me home (4 christmas)",
       artist: "Olivia Rodrigo",
