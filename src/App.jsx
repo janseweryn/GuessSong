@@ -1131,7 +1131,7 @@ const manualDaily = {
     },
     {
       title: "Coldest Winter",
-      artist: "Doja Cat",  
+      artist: "Kanye West",  
       cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4d/75/2d/4d752db1-022d-f65d-40a1-a2390f01427a/13UAEIM26465.rgb.jpg/600x600bb.jpg",
       snippet:  "/songs/rap/kanye_west_coldest_winter.mp3",
       categories: ["rap"],
