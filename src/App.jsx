@@ -1138,6 +1138,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+  "2026-12-04": [
+     {
+      title: "What Was I Made For?",
+      artist: "Billie Eilish",
+      cover: "/songs/covers/whatwasmade.jpg",
+      snippet:"/songs/pop/what_was_made.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Ramble On",
+      artist: "Led Zeppelin", 
+      cover:"/songs/covers/zeppelin2.jpg",
+      snippet: "/songs/rock/ramble_on.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "Lalisa",
+      artist: "Lisa",  
+      cover: "/songs/covers/lisa.jpg",
+      snippet:  "/songs/pop/lalisa.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
