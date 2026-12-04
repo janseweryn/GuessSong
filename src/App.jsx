@@ -1163,6 +1163,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+  "2026-12-05": [
+     {
+      title: "Sigma Boy (Сигма Бой)",
+      artist: "Betsy & Maria Iankovskaia",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bd/3b/26/bd3b26a5-c9c7-f458-5be4-0e7f70fe133f/3617663690126.jpg/600x600bb.jpg",
+      snippet: "/songs/pop/betsy_maria_iankovskaia_sigma_boy.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Fly Away",
+      artist: "Lenny Kravitz", 
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e6/e6/2b/e6e62b8d-3616-dc96-b65e-9ff31eddecd3/13UABIM59279.rgb.jpg/600x600bb.jpg",
+      snippet: "/songs/rock/lenny_kravitz_fly_away.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "7 rings",
+      artist: "Ariana Grande",
+      cover: "/songs/covers/thanku.jpg",
+      snippet:  "/songs/pop/7rings.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
