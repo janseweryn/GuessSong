@@ -1188,6 +1188,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+  "2026-12-06": [
+     {
+      title: "Santa Tell Me",
+      artist: "Ariana Grande", 
+      cover: "/songs/covers/santatell.jpg",
+      snippet: "/songs/pop/santa_tell.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Santa Claus Is Coming to Town",
+      artist: "Frank Sinatra",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/28/f8/7028f8d4-6cea-f7b8-937f-8c41792949ad/792755032954_Cover.jpg/600x600bb.jpg",
+      snippet: "/songs/pop/martina_mcbride_santa_claus_is_coming_to_town.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "Represent",
+      artist: "Nas",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b9/eb/cc/b9ebccbc-5ba4-2cdb-5332-b065739abd9a/886444567619.jpg/600x600bb.jpg",
+      snippet:  "/songs/rap/nas_represent.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
