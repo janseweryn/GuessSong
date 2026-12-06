@@ -1213,6 +1213,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+   "2026-12-07": [
+     {
+      title: "Tears",
+      artist: "Sabrina Carpenter",
+      cover: "/songs/covers/mansbest.jpg",
+      snippet: "/songs/pop/tears2.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "People Are Strange",
+      artist: "The Doors", 
+      cover: "/songs/covers/strange.jpg",
+      snippet: "/songs/rock/strange_people.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "Impreza",
+      artist: "Sobel",
+      cover: "/songs/covers/impreza.jpg",
+      snippet:  "/songs/Polskie/Sobel_Impreza.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
