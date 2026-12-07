@@ -1238,6 +1238,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+  "2026-12-08": [
+     {
+      title: "Ain't In LA",
+      artist: "ADÉLA",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/19/e8/5419e883-3cc4-5d8b-a10d-c1fee1f5c969/26UMGIM82372.rgb.jpg/600x600bb.jpg",
+      snippet: "/songs/pop/ad_la_ain_t_in_la.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Ain't It Fun",
+      artist: "Paramore",  
+      cover: "/songs/covers/paramore.jpg",
+      snippet: "/songs/pop/aint_fun.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "Ain't It Funny",
+      artist: "Danny Brown",
+      cover: "/songs/covers/atrocity.jpg",
+      snippet:  "/songs/pop/jennifer_lopez_ain_t_it_funny_feat_ja_rule_cadillac_tah_murder_remix.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
