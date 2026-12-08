@@ -1263,6 +1263,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+  "2026-12-09": [
+     {
+      title: "Treasure",
+      artist: "Bruno Mars",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/15/63/53/156353b8-d45b-a17d-f553-2d125aeb3cb3/075679957474.jpg/600x600bb.jpg",
+      snippet: "/songs/pop/bruno_mars_treasure.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Something",
+      artist: "The Beatles", 
+      cover: "/songs/covers/abbey.jpg",
+      snippet: "/songs/rock/something.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "SHEESH",
+      artist: "BABYMONSTER",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/68/85/fb68856f-4965-5d30-78ea-fe6bb261f4ff/3000px.jpg/600x600bb.jpg",
+      snippet:  "/songs/pop/babymonster_sheesh.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
