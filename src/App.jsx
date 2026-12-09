@@ -1288,6 +1288,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+  "2026-12-10": [
+     {
+      title: "Prayer in C (Robin Schulz Radio Edit)",
+      artist: "Lilly Wood & The Prick and Robin Schulz",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d0/34/9b/d0349b33-35fb-8913-8755-08b6a1bdd382/21UMGIM47740.rgb.jpg/600x600bb.jpg",
+      snippet: "/songs/pop/lilly_wood_the_prick_and_robin_schulz_prayer_in_c_robin_schulz_radio_edit.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Wicked Game",
+      artist: "Chris Isaak",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/55/c2/2b55c258-0f75-bdee-dfce-abdee319a134/825646217687.jpg/600x600bb.jpg",
+      snippet: "/songs/rock/chris_isaak_wicked_game.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "Pach Pach",
+      artist: "Majki & Major SPZ",
+      cover: "/songs/covers/pach.jpg",
+      snippet:  "/songs/Polskie/pach.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [

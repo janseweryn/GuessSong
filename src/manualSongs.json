@@ -866,5 +866,12 @@
     "categories": ["Polskie Rap", "Polskie Rap 10s"],
     "snippet": "/songs/Polskie/RzabolwRapie.mp3",
     "cover": "a"
+  },
+  {
+    "title": "Pach Pach",
+    "artist": "Majki & Major SPZ",
+    "categories": ["Polskie Rap", "Polskie Rap 20s"],
+    "snippet": "/songs/Polskie/pach.mp3",
+    "cover": "/songs/covers/pach.jpg"
   }
 ]
