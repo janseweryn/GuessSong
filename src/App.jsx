@@ -1313,6 +1313,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+  "2026-12-11": [
+     {
+      title: "This Is For",
+      artist: "Twice", 
+      cover: "/songs/covers/thisfor.jpg",
+      snippet: "/songs/pop/this_for.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Nemo",
+      artist: "Nightwish",
+      cover: "a",
+      snippet: "/songs/rock/malcolm_todd_nemo.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "Highest In The Room",
+      artist: "Travis Scott",
+      cover: "/songs/covers/highestroom.jpg",
+      snippet:  "/songs/rap/highest_room.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
