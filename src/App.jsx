@@ -1338,6 +1338,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+  "2026-12-12": [
+     {
+      title: "Human",
+      artist: "Rag'n'Bone Man",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cc/81/83/cc818302-ff27-bbbf-195e-f72bb39d32c2/886446364636.jpg/600x600bb.jpg",
+      snippet: "/songs/rock/rag_n_bone_man_human.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Ziggy Stardust",
+      artist: "David Bowie", 
+      cover: "/songs/covers/ziggy.jpg",
+      snippet: "/songs/rock/ziggy.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "All Eyez On Me (feat. Big Syke)",
+      artist: "2Pac",
+      cover: "/songs/covers/eyez.jpg",
+      snippet:  "/songs/pop/or3o_all_eyes_on_me.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
