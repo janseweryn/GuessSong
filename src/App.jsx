@@ -1363,6 +1363,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+    "2026-12-13": [
+     {
+      title: "Image",
+      artist: "Magdalena Bay",
+      cover: "/songs/covers/imaginal.jpg",
+      snippet: "/songs/pop/image.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Knockin' On Heaven's Door",
+      artist: "Guns N' Roses", 
+      cover: "/songs/covers/illusion2.jpg",
+      snippet: "/songs/rock/knockin_door.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "I Like It",
+      artist: "Cardi B, Bad Bunny & J Balvin",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ca/58/e5/ca58e5e3-acb7-8ca3-6af9-ad63af3b71f1/075679873675.jpg/600x600bb.jpg",
+      snippet:  "/songs/rap/cardi_b_bad_bunny_j_balvin_i_like_it.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
