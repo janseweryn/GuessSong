@@ -1388,6 +1388,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+   "2026-12-14": [
+     {
+      title: "Headphones On",
+      artist: "Addison Rae",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/e4/55/b9e455ae-2c1a-2668-c3e1-80cbfd0a5300/196872986006.jpg/600x600bb.jpg",
+      snippet: "/songs/pop/addison_rae_headphones_on.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "That's All",
+      artist: "Genesis", 
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8b/7b/ce/8b7bcee5-4c31-aab1-7a65-82e757057e83/mzi.ykiyfzna.jpg/600x600bb.jpg",
+      snippet: "/songs/rock/genesis_that_s_all.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "rockstar (feat. 21 Savage)",
+      artist: "Post Malone",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/55/9f/fb/559ffb75-3c00-abd6-7b1f-8b6b1518b173/18UMGIM22101.rgb.jpg/600x600bb.jpg",
+      snippet:  "/songs/rap/post_malone_rockstar_feat_21_savage.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
