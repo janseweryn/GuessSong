@@ -873,5 +873,12 @@
     "categories": ["Polskie Rap", "Polskie Rap 20s"],
     "snippet": "/songs/Polskie/pach.mp3",
     "cover": "/songs/covers/pach.jpg"
+  },
+  {
+    "title": "Dzień Jeden w Roku",
+    "artist": "Czerwone Gitary",
+    "categories": ["Pop", "Pop 70s"],
+    "snippet": "/songs/pop/dzienwroku.mp3",
+    "cover": "a"
   }
 ]
