@@ -1412,6 +1412,150 @@ const CATEGORY_NAMES = {
   polish_rap: "Polskie Rap",
 };
 
+const CHRISTMAS_SONGS = [
+  {
+   "title": "Santa Tell Me",
+    "artist": "Ariana Grande",  
+    "categories": ["Pop", "Pop 10s"],
+    "snippet": "/songs/pop/santa_tell.mp3",
+    "cover": "/songs/covers/santatell.jpg"
+  },
+  {
+    "title": "It's the Most Wonderful Time of the Year",
+    "artist": "Andy Williams",
+    "categories": ["Pop", "Pop 60s"],
+    "snippet": "/songs/pop/andy_williams_it_s_the_most_wonderful_time_of_the_year.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/600x600bb.jpg"
+  },
+  {
+    "title": "Rockin' Around the Christmas Tree (Single)",
+    "artist": "Brenda Lee",
+    "categories": ["Pop", "Pop 50s"],
+    "snippet": "/songs/pop/brenda_lee_rockin_around_the_christmas_tree_single.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/600x600bb.jpg"
+  },
+  {
+    "title": "Driving Home for Christmas",
+    "artist": "Chris Rea",
+    "categories": ["Rock", "Rock 80s"],
+    "snippet": "/songs/rock/chris_rea_driving_home_for_christmas.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/32/15/fb/3215fb5d-cc57-12f8-8cd9-b0147e9021b2/809274212825.jpg/600x600bb.jpg"
+  },
+  {
+    "title": "Kto Wie?",
+    "artist": "De Su",
+    "categories": ["Pop", "Pop 00s"],
+    "snippet": "/songs/pop/de_su_kto_wie.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/a4/24/fca4247c-77cb-2240-9950-ae9aa5990f13/7333596810658.jpg/600x600bb.jpg"
+  },
+  {
+    "title": "Let It Snow (feat. Brian McKnight)",
+    "artist": "Dean Martin",
+    "categories": ["Pop", "Pop 90s"],
+    "snippet": "/songs/pop/boyz_ii_men_let_it_snow_feat_brian_mcknight_remastered_2024.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/86/29/fe8629ff-c42a-f3cc-a482-aae1518d88c4/24UM1IM08706.rgb.jpg/600x600bb.jpg"
+  },
+  {
+    "title": "Happy Xmas (War Is Over)",
+    "artist": "John Lennon & Yoko Ono",
+    "categories": ["Rock", "Rock 70s"],
+    "snippet": "/songs/rock/john_lennon_yoko_ono_happy_xmas_war_is_over_the_ultimate_mix.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/10/a0/94/10a094fd-a25a-c83f-512e-14f3020f8f3b/20UMGIM66609.rgb.jpg/600x600bb.jpg"
+  },
+  {
+    "title": "Underneath the Tree",
+    "artist": "Kelly Clarkson",
+    "categories": ["Pop", "Pop 10s"],
+    "snippet": "/songs/pop/kelly_clarkson_underneath_the_tree.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ee/40/2d/ee402d50-4a55-bcbe-b71c-6690784d4d37/886444201209.jpg/600x600bb.jpg"
+  },
+  {
+    "title": "Winter Wonderland",
+    "artist": "Laufey",
+    "categories": ["Pop", "Pop 20s"],
+    "snippet": "/songs/pop/backstreet_boys_winter_wonderland.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/95/e5/49/95e549de-b4c7-b6a8-72ca-d30000bab9ac/4050538854701.jpg/600x600bb.jpg"
+  },
+  {
+    "title": "A Nonsense Christmas",
+    "artist": "Sabrina Carpenter",
+    "categories": ["Pop", "Pop 20s"],
+    "snippet": "/songs/pop/sabrina_carpenter_a_nonsense_christmas.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/31/b5/25/31b525da-43ea-164e-3a6a-92dd263e731b/22UM1IM40473.rgb.jpg/600x600bb.jpg"
+  },
+  {
+    "title": "Merry Christmas Everyone",
+    "artist": "Shakin' Stevens",
+    "categories": ["Rock", "Rock 80s"],
+    "snippet": "/songs/rock/shakin_stevens_merry_christmas_everyone.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/fc/91/b9/mzi.ntawvhlc.jpg/600x600bb.jpg"
+  },
+  {
+    "title": "Snowman",
+    "artist": "Sia",
+    "categories": ["Pop", "Pop 10s"],
+    "snippet": "/songs/pop/sia_snowman.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/600x600bb.jpg"
+  },
+  {
+    "title": "Z kopyta kulig rwie",
+    "artist": "Skaldowie",
+    "categories": ["Pop", "Pop 00s"],
+    "snippet": "/songs/pop/skaldowie_z_kopyta_kulig_rwie.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c3/64/18/c364184b-2bac-2ccc-a00a-7a977c68cc7b/cover.jpg/600x600bb.jpg"
+  },
+   {
+      title: "take me home (4 christmas)",
+      artist: "Olivia Rodrigo",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/a6/39/4fa63976-a53a-0084-ef73-b49bc2d8c29e/26UM1IM40331.rgb.jpg/600x600bb.jpg",
+      snippet:"/songs/pop/olivia_rodrigo_take_me_home_4_christmas.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "It's Beginning To Look a Lot Like Christmas",
+      artist: "Michael Bublé",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/600x600bb.jpg",
+      snippet: "/songs/pop/michael_bubl_it_s_beginning_to_look_a_lot_like_christmas.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+    "title": "Jingle Bell Rock",
+    "artist": "Bobby Helms",
+    "categories": ["Pop", "Pop 60s"],
+    "snippet": "/songs/pop/bobby_helms_jingle_bell_rock.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/1a/c2/ef1ac2d5-7f9e-fa8b-3f9c-5cac6a56a1ca/24UMGIM45455.rgb.jpg/600x600bb.jpg"
+  },
+  {
+    "title": "Zaśnieżone miasta",
+    "artist": "Gromee & Sound'n'Grace",
+    "categories": ["Pop", "Pop 10s"],
+    "snippet": "/songs/pop/gromee_sound_n_grace_zasniezone_miasta.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cd/a6/9d/cda69dad-f4cd-de3c-5441-5e9f4587be96/0000408827711.jpg/600x600bb.jpg"
+  },
+  {
+    "title": "Carol of the Bells",
+    "artist": "John Williams",
+    "categories": ["Pop", "Pop 90s"],
+    "snippet": "/songs/pop/john_williams_carol_of_the_bells.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/01/3b/9c013b6d-a316-3119-a94a-c2ef2fbfbefa/886445465518.jpg/600x600bb.jpg"
+  },
+  {
+    "title": "Feliz Navidad",
+    "artist": "José Feliciano",
+    "categories": ["Pop", "Pop 70s"],
+    "snippet": "/songs/pop/jos_feliciano_feliz_navidad.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/600x600bb.jpg"
+  },
+  {
+    "title": "Dzień Jeden w Roku",
+    "artist": "Czerwone Gitary",
+    "categories": ["Pop", "Pop 70s"],
+    "snippet": "/songs/pop/dzienwroku.mp3",
+    "cover": "a"
+  }
+];
+
 const simplifyText = (text) => {
   if (!text) return "";
   return text
@@ -1584,6 +1728,29 @@ const [fullDuration, setFullDuration] = useState(0);
     setNoDaily(false);
   };
 
+  const startChristmas = () => {
+    if (!CHRISTMAS_SONGS.length) return;
+    const queue = [...CHRISTMAS_SONGS].sort(() => Math.random() - 0.5);
+    setDailySongs(queue);
+    setDailyIndex(0);
+    setCurrentSong(queue[0]);
+    setMode("christmas");
+    setDailyComplete(false);
+    setSnippetIndex(0);
+    setFullCurrentTime(0);
+    setFullDuration(0);
+    setIsFullPlaying(false);
+    setCurrentTime(0);
+    setLastSnippetIndex(-1);
+    setHasPlayedCurrentLevel(false);
+    setIsCorrect(false);
+    setGameOver(false);
+    setIsPlaying(false);
+    setWrongAnswers([]);
+    setStats(null);
+    clearTimers();
+  };
+
  const playSnippet = () => {
   if (!currentSong) return;
   const level = LEVELS[snippetIndex];
@@ -1628,15 +1795,19 @@ const [fullDuration, setFullDuration] = useState(0);
 
   const handleGuess = () => {
     const parts = userGuess.split(" - ");
-    const simplifiedGuess = simplifyText(parts[0]);
-    const simplifiedCorrect = simplifyText(currentSong.title);
+    const simplifiedTitleGuess = simplifyText(parts[0]);
+    const simplifiedTitleCorrect = simplifyText(currentSong.title);
+    const simplifiedArtistGuess = simplifyText(parts[1]);
+    const simplifiedArtistCorrect = simplifyText(currentSong.artist);
 
-    if (simplifiedGuess === simplifiedCorrect) {
+    const titleMatches = simplifiedTitleGuess === simplifiedTitleCorrect;
+    const artistMatches = Boolean(simplifiedArtistGuess) && simplifiedArtistGuess === simplifiedArtistCorrect;
+
+    if (titleMatches && artistMatches) {
       setIsCorrect(true);
       stopSnippet();
       finishGame(currentSong, LEVELS[snippetIndex].label);
     } else {
-      const artistMatches = parts[1] && currentSong.artist.toLowerCase().includes(parts[1].toLowerCase().trim());
       setWrongAnswers(prev => [...prev, { title: userGuess, artistCorrect: artistMatches }]);
       skipToNext();
     }
@@ -1740,23 +1911,33 @@ const [fullDuration, setFullDuration] = useState(0);
             <button onClick={() => selectCategory("polish_rock")} style={{ margin: 8 }}>🎸 Polski Rock</button>
             <button onClick={() => selectCategory("polish_rap")} style={{ margin: 8 }}>🧢 Polski Rap</button>
           </div>
+          <div style={{ marginTop: 30 }}>
+            <h3 style={{ color: "#aaa" }}>🎄 Świąteczne</h3>
+            <button onClick={startChristmas} style={{ margin: 8 }}>🎄 Świąteczne</button>
+          </div>
           <button onClick={startDaily} style={{ background: "#8b5cf6", color: "white", padding: "10px 16px", borderRadius: 10, fontWeight: "bold", border: "none", cursor: "pointer", marginTop: 30 }}>🎯 Daily Challenge</button>
           {noDaily && <p style={{ color: "#ff5555" }}>Brak daily na dziś 😢</p>}
         </div>
       )}
 
-      {(mode === "category" || mode === "daily") && currentSong && (
+      {(mode === "category" || mode === "daily" || mode === "christmas") && currentSong && (
         <>
           {dailyComplete ? (
             <div style={{ marginTop: 100 }}>
-              <h2>✅ Daily ukończone!</h2>
+              <h2>{mode === "christmas" ? "🎄 Świąteczne ukończone!" : "✅ Daily ukończone!"}</h2>
               <button onClick={() => setMode("menu")} style={{ background: "#555", color: "white", padding: "10px 16px", borderRadius: 10, border: "none", cursor: "pointer" }}>⬅ Wróć</button>
             </div>
           ) : (
            <GameView 
-            title={mode === "daily" ? `🎯 Daily ${dailyIndex + 1}/${dailySongs.length} — ${currentSong.dailyCategory}` : `🎵 ${CATEGORY_NAMES[category]} Mode`}
+            title={
+              mode === "daily"
+                ? `🎯 Daily ${dailyIndex + 1}/${dailySongs.length} — ${currentSong.dailyCategory}`
+                : mode === "christmas"
+                ? `🎄 Świąteczne ${dailyIndex + 1}/${dailySongs.length}`
+                : `🎵 ${CATEGORY_NAMES[category]} Mode`
+            }
             onBack={() => { setMode("menu"); clearTimers(); }}
-            {...{ currentSong, snippetIndex, displayedTime, LEVELS, audioRef, isPlaying, playSnippet, stopSnippet, skipToNext, giveUp, wrongAnswers, isCorrect, gameOver, userGuess, setUserGuess, handleGuess, isFullPlaying, playFullSong, stopFullSong, startNewSong: mode === "daily" ? nextDailySong : () => startNewSong(), stats }}
+            {...{ currentSong, snippetIndex, displayedTime, LEVELS, audioRef, isPlaying, playSnippet, stopSnippet, skipToNext, giveUp, wrongAnswers, isCorrect, gameOver, userGuess, setUserGuess, handleGuess, isFullPlaying, playFullSong, stopFullSong, startNewSong: (mode === "daily" || mode === "christmas") ? nextDailySong : () => startNewSong(), stats }}
             volume={volume}
             setVolume={setVolume}
             currentTime={currentTime}
