@@ -1413,6 +1413,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+   "2026-12-15": [
+     {
+      title: "The Fate Of Ophelia",
+      artist: "Taylor Swift",
+      cover: "/songs/covers/showgirl.jpg",
+      snippet: "/songs/pop/ophelia.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Change (In the House of Flies)",
+      artist: "Deftones", 
+      cover: "/songs/covers/pony.jpg",
+      snippet: "/songs/rock/change.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "It's Tricky",
+      artist: "Run-DMC",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/00/3f/21/003f21c0-6bc3-dbed-7081-04ffaf172016/078221640824.jpg/600x600bb.jpg",
+      snippet:  "/songs/rap/run_dmc_it_s_tricky.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
