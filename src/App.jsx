@@ -1438,6 +1438,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+   "2026-12-16": [
+     {
+      title: "Sofia",
+      artist: "Clairo",
+      cover: "/songs/covers/immunity.jpg",
+      snippet: "/songs/pop/sofia.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Psycho Killer",
+      artist: "Talking Heads", 
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music/y2004/m08/d17/h21/s06.xwrnkppg.jpg/600x600bb.jpg",
+      snippet: "/songs/rock/talking_heads_psycho_killer.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "Just Can't Get Enough",
+      artist: "Black Eyed Peas", 
+      cover: "/songs/covers/beginning.jpg",
+      snippet:  "/songs/pop/cant_enough.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
