@@ -1463,6 +1463,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+   "2026-12-17": [
+     {
+      title: "Bored",
+      artist: "Billie Eilish",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/85/be/22/85be22e4-b915-5318-847b-cc438fa8e535/17UMGIM86543.rgb.jpg/600x600bb.jpg",
+      snippet: "/songs/rock/billie_eilish_bored.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Sweet Caroline",
+      artist: "Neil Diamond",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/46/dc/ef46dc23-467a-7a23-aefb-c3baf4ccdbbc/14UMGIM25084.rgb.jpg/600x600bb.jpg",
+      snippet: "/songs/pop/neil_diamond_sweet_caroline_single_version.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "Fancy (feat. Charli XCX)",
+      artist: "Iggy Azalea",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/32/64/0d/32640dc0-879a-2771-cfe7-91ea4568436a/14UMGIM08058.rgb.jpg/600x600bb.jpg",
+      snippet:  "/songs/rap/iggy_azalea_fancy_feat_charli_xcx.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
