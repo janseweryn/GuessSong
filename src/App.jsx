@@ -1488,6 +1488,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+  "2026-12-18": [
+     {
+      title: "Stateside (with Zara Larsson)",
+      artist: "PinkPantheress",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/d2/bb/b0d2bb76-41a2-1bb1-586c-107b63e4181d/5026854077819.jpg/600x600bb.jpg",
+      snippet:  "/songs/pop/pinkpantheress_stateside_with_zara_larsson.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Nookie",
+      artist: "Limp Bizkit", 
+      cover: "/songs/covers/significant.jpg",
+      snippet: "/songs/rock/nookie.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "The Real Slim Shady",
+      artist: "Eminem", 
+      cover: "/songs/covers/marshall.jpg",
+      snippet:  "/songs/rap/real_slim.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
