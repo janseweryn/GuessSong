@@ -1513,6 +1513,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+  "2026-12-19": [
+     {
+      title: "Habits (Stay High)",
+      artist: "Tove Lo",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/d2/bb/b0d2bb76-41a2-1bb1-586c-107b63e4181d/5026854077819.jpg/600x600bb.jpg",
+      snippet:  "/songs/rock/tove_lo_habits_stay_high.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Ain't Talkin' 'Bout Love",
+      artist: "Van Halen", 
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7a/ef/88/7aef88ad-25aa-be91-eb78-8917c3f114f7/603497894130.jpg/600x600bb.jpg",
+      snippet: "/songs/rock/van_halen_ain_t_talkin_bout_love.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "Type Shit",
+      artist: "Future, Metro Boomin, Travis Scott & Playboi Carti",
+      cover: "/songs/covers/wedonttrust.jpg",
+      snippet: "/songs/rap/type_shit.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
