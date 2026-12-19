@@ -1538,6 +1538,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+    "2026-12-20": [
+     {
+      title: "Sour Candy",
+      artist: "Lady Gaga & BLACKPINK",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/d2/bb/b0d2bb76-41a2-1bb1-586c-107b63e4181d/5026854077819.jpg/600x600bb.jpg",
+      snippet:  "/songs/pop/sour_candy.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "T.N.T.",
+      artist: "AC/DC",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7a/ef/88/7aef88ad-25aa-be91-eb78-8917c3f114f7/603497894130.jpg/600x600bb.jpg",
+      snippet: "/songs/rock/tnt.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "All Girls Are the Same",
+      artist: "Juice WRLD",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/07/2b/a4/072ba4fa-7f4c-f478-6f22-13f9e62ac1be/21UMGIM53733.rgb.jpg/600x600bb.jpg",
+      snippet: "/songs/rap/juice_wrld_all_girls_are_the_same.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
