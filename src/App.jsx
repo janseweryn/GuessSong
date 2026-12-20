@@ -1563,6 +1563,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+  "2026-12-21": [
+     {
+      title: "Like a G6",
+      artist: "Far East Movement, The Cataracs & Dev",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5f/69/26/5f6926ea-5a7f-17d9-25ce-dbcddfbc14d8/10UMGIM25431.rgb.jpg/600x600bb.jpg",
+      snippet:  "/songs/pop/far_east_movement_the_cataracs_dev_like_a_g6.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "My Hero",
+      artist: "Foo Fighters",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/f5/86/68f586ca-a375-9965-a864-9e227e77ef5b/884977570328.jpg/600x600bb.jpg",
+      snippet: "/songs/rock/foo_fighters_my_hero.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "All Falls Down",
+      artist: "Kanye West",
+      cover: "/songs/covers/college.jpg",
+      snippet: "/songs/rap/falls_down.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
