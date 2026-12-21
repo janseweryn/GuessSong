@@ -1588,6 +1588,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+   "2026-12-22": [
+     {
+      title: "Maps",
+      artist: "Maroon 5",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0d/f0/8b/0df08b64-3743-4ae0-f3cc-1314716d841d/14UMGIM31675.rgb.jpg/600x600bb.jpg",
+      snippet:  "/songs/pop/maroon_5_maps.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Heart of Glass",
+      artist: "Blondie",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2f/0b/25/2f0b252d-838e-4f19-3c08-91e49b269564/15UMGIM18445.rgb.jpg/600x600bb.jpg",
+      snippet: "/songs/pop/blondie_heart_of_glass.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "The Time Is Now",
+      artist: "John Cena & Tha Trademarc",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f7/1a/1b/f71a1bce-ebf2-66cc-e1c8-b2563719dc22/mzi.nzichsfo.jpg/600x600bb.jpg",
+      snippet: "/songs/rap/john_cena_tha_trademarc_the_time_is_now.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
