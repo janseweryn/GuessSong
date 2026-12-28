@@ -2820,6 +2820,13 @@
     "snippet": "/songs/pop/borderline.mp3",
     "cover": "/songs/covers/slowrush.jpg"
   },
+   {
+    "title": "bad idea",
+    "artist": "Ariana Grande",
+    "categories": ["Pop", "Pop 10s"],
+    "snippet": "/songs/pop/ariana_grande_bad_idea.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e4/06/d3/e406d3d8-2507-e585-c919-60bc5446985c/19UMGIM03689.rgb.jpg/600x600bb.jpg"
+  },
   {
    "title": "Let It Happen",
     "artist": "Tame Impala",  
@@ -4275,6 +4282,20 @@
     "categories": ["Rock", "Rock 60s"],
     "snippet": "/songs/rock/ramble_on.mp3",
     "cover": "/songs/covers/zeppelin2.jpg"
+  },
+  {
+    "title": "Sigma Boy (Сигма Бой)",
+    "artist": "Betsy & Maria Iankovskaia",
+    "categories": ["Pop", "Pop 20s"],
+    "snippet": "/songs/pop/betsy_maria_iankovskaia_sigma_boy.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bd/3b/26/bd3b26a5-c9c7-f458-5be4-0e7f70fe133f/3617663690126.jpg/600x600bb.jpg"
+  },
+  {
+    "title": "Young and Beautiful",
+    "artist": "Lana Del Rey",
+    "categories": ["Pop", "Pop 10s"],
+    "snippet": "/songs/pop/lana_del_rey_young_and_beautiful_dh_orchestral_version.mp3",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/da/0d/0d/da0d0d4f-f947-d34d-d069-61f6b4824e3f/13UMGIM46510.rgb.jpg/600x600bb.jpg"
   },
   {
    "title": "Rock And Roll",

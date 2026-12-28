@@ -1713,6 +1713,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+  "2026-12-29": [
+     {
+      title: "Pon de Replay",
+      artist: "Rihanna",
+      cover:  "/songs/covers/musicsun.jpg",
+      snippet: "/songs/pop/pon_replay.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Let It Happen",
+      artist: "Tame Impala", 
+      cover: "/songs/covers/currents.jpg",
+      snippet: "/songs/pop/let_happen.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "bad idea",
+      artist: "Ariana Grande",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e4/06/d3/e406d3d8-2507-e585-c919-60bc5446985c/19UMGIM03689.rgb.jpg/600x600bb.jpg",
+      snippet: "/songs/pop/ariana_grande_bad_idea.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
