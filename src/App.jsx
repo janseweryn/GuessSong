@@ -1738,6 +1738,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+  "2026-12-30": [
+     {
+      title: "...Baby One More Time",
+      artist: "Britney Spears", 
+      cover:  "/songs/covers/moretime.jpg",
+      snippet: "/songs/pop/baby_more_time.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Time is Running Out",
+      artist: "Muse",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4a/73/ab/4a73abdf-1d55-b3fe-484d-e023a507428e/5054197904233.jpg/600x600bb.jpg",
+      snippet: "/songs/rock/muse_time_is_running_out.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "About Damn Time",
+      artist: "Lizzo",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b8/20/f9/b820f951-e53c-93bf-e75d-33df6165e7c1/075679736109.jpg/600x600bb.jpg",
+      snippet: "/songs/pop/lizzo_about_damn_time.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
