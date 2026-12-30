@@ -1763,6 +1763,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+  "2026-12-31": [
+     {
+      title: "Last Friday Night (T.G.I.F.)",
+      artist: "Katy Perry",
+      cover:  "/songs/covers/teenagedream.jpg",
+      snippet: "/songs/pop/last_friday.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "The Final Countdown",
+      artist: "Europe",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/4d/a9/004da9d2-9b4f-99f4-d396-72ec786fb88c/696998575721.jpg/600x600bb.jpg",
+      snippet: "/songs/rock/europe_the_final_countdown.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "Bye Bye Bye",
+      artist: "*NSYNC",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/36/22/d6/3622d665-873c-57b8-392b-971292e6086f/012414170224.jpg/600x600bb.jpg",
+      snippet: "/songs/pop/nsync_bye_bye_bye.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
