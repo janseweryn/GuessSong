@@ -1788,6 +1788,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+  "2027-01-01": [
+     {
+      title: "Hello",
+      artist: "Adele",
+      cover:  "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/8c/24/088c2405-2e33-801b-5c38-e967f2c01e69/191404113974.png/600x600bb.jpg",
+      snippet: "/songs/pop/adele_hello.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Welcome to the Black Parade",
+      artist: "My Chemical Romance",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7e/ac/69/7eac6998-7fa4-f1ab-9601-e8b791c736fa/mzi.fbpszunc.jpg/600x600bb.jpg",
+      snippet: "/songs/rock/my_chemical_romance_welcome_to_the_black_parade.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "Kitty (MOMO)",
+      artist: "MISAMO",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/04/f4/5b04f4a5-cd9d-c82c-2594-6ea28eed92c5/5026854408385.jpg/600x600bb.jpg",
+      snippet: "/songs/pop/misamo_kitty_momo.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
