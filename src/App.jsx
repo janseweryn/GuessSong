@@ -1813,6 +1813,31 @@ const manualDaily = {
       dailyCategory: "Rap",
     },
   ],
+   "2027-01-02": [
+     {
+      title: "Positions",
+      artist: "Ariana Grande",
+      cover:  "/songs/covers/positions.jpg",
+      snippet: "/songs/pop/positions.mp3",
+      categories: ["pop"],
+      dailyCategory: "Pop",
+    },
+   {
+      title: "Back to the Old House",
+      artist: "The Smiths",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/73/d5/fb73d503-8e0a-c17f-7f34-ac5a566a192d/825646642847.jpg/600x600bb.jpg",
+      snippet: "/songs/rock/the_smiths_back_to_the_old_house.mp3",
+      dailyCategory: "Rock",
+    },
+    {
+      title: "Praise The Lord (Da Shine) [feat. Skepta]",
+      artist: "A$AP Rocky",
+      cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d3/91/9c/d3919c54-3426-07a2-91a4-b4e46b2a8d34/886447076453.jpg/600x600bb.jpg",
+      snippet: "/songs/rap/a_ap_rocky_praise_the_lord_da_shine_feat_skepta.mp3",
+      categories: ["rap"],
+      dailyCategory: "Rap",
+    },
+  ],
 };
 
 const LEVELS = [
